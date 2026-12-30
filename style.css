@@ -1,0 +1,135 @@
+/* Basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3ff;
+    color: #333;
+}
+
+/* Main section */
+.pricing-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.pricing-section h1 {
+    font-size: 35px;
+    color: #243b70;
+    margin-bottom: 10px;
+}
+
+.pricing-section p {
+    margin-bottom: 25px;
+}
+
+/* Monthly and Yearly buttons */
+.toggle {
+    margin-bottom: 35px;
+}
+
+.toggle button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #243b70;
+    cursor: pointer;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.toggle button.active {
+    background: #3159b7;
+    color: white;
+}
+
+/* Pricing card container */
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Individual cards */
+.pricing-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    position: relative;
+    transition: 0.3s;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.pricing-card h2 {
+    color: #3159b7;
+    margin-bottom: 20px;
+}
+
+.pricing-card h3 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.pricing-card li {
+    margin: 15px 0;
+}
+
+/* Get Started button */
+.pricing-card button {
+    background: #3159b7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pricing-card button:hover {
+    background: #172e69;
+}
+
+/* Popular badge */
+.popular {
+    border: 3px solid #3159b7;
+    transform: scale(1.04);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    right: 15px;
+    background: #ffb52e;
+    color: #222;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Responsive design */
+@media (max-width: 800px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .popular {
+        transform: none;
+    }
+}
